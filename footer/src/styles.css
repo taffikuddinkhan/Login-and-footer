@@ -1,0 +1,5 @@
+/* Reset default body margin to allow full-width layout */
+html, body {
+  margin: 0;
+  padding: 0;
+}
